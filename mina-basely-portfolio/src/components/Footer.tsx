@@ -7,7 +7,7 @@ export function Footer() {
         <p className="text-lg text-foreground/70 mb-10 max-w-2xl">
           Stop wasting days on manual IFC cleanup. Let's automate your processes and guarantee high-quality deliverables.
         </p>
-        <a href="mailto:contact@example.com?subject=Quote Request" className="px-8 py-4 rounded-full bg-foreground text-background font-bold text-lg hover:scale-105 transition-transform">
+        <a href="mailto:minabasely7@gmail.com?subject=Quote Request" className="px-8 py-4 rounded-full bg-foreground text-background font-bold text-lg hover:scale-105 transition-transform">
           Request a Quote Today
         </a>
         

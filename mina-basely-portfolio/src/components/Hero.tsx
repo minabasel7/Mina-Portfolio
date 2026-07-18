@@ -39,10 +39,10 @@ export function Hero() {
           </p>
           
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a href="mailto:contact@example.com" className="w-full sm:w-auto px-8 py-3 rounded-full bg-foreground text-background font-medium hover:scale-105 transition-transform">
+            <a href="mailto:minabasely7@gmail.com" className="w-full sm:w-auto px-8 py-3 rounded-full bg-foreground text-background font-medium hover:scale-105 transition-transform">
               Contact Me
             </a>
-            <a href="mailto:contact@example.com?subject=Quote Request" className="w-full sm:w-auto px-8 py-3 rounded-full glass-card hover:bg-white/10 transition-colors font-medium border border-white/20">
+            <a href="mailto:minabasely7@gmail.com?subject=Quote Request" className="w-full sm:w-auto px-8 py-3 rounded-full glass-card hover:bg-white/10 transition-colors font-medium border border-white/20">
               Request a Quote
             </a>
           </div>

@@ -25,7 +25,7 @@ export function Services() {
             <p className="text-foreground/60 max-w-xl">Specialized OpenBIM solutions designed for speed, accuracy, and full compliance with industry standards.</p>
           </div>
           <div className="mt-6 md:mt-0">
-            <a href="mailto:contact@example.com" className="text-primary hover:text-primary/80 font-medium inline-flex items-center gap-2 transition-colors">
+            <a href="mailto:minabasely7@gmail.com" className="text-primary hover:text-primary/80 font-medium inline-flex items-center gap-2 transition-colors">
               Request a specific service <span aria-hidden="true">&rarr;</span>
             </a>
           </div>

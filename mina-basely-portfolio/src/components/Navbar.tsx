@@ -8,13 +8,14 @@ export function Navbar() {
           Mina Basely
         </Link>
         <nav className="hidden md:flex gap-6 text-sm text-foreground/80">
-          <Link href="#about" className="hover:text-foreground transition-colors">About</Link>
-          <Link href="#services" className="hover:text-foreground transition-colors">Services</Link>
-          <Link href="#workflow" className="hover:text-foreground transition-colors">Workflow</Link>
-          <Link href="#faq" className="hover:text-foreground transition-colors">FAQ</Link>
+          <Link href="/#about" className="hover:text-foreground transition-colors">About</Link>
+          <Link href="/#services" className="hover:text-foreground transition-colors">Services</Link>
+          <Link href="/#workflow" className="hover:text-foreground transition-colors">Workflow</Link>
+          <Link href="/#faq" className="hover:text-foreground transition-colors">FAQ</Link>
+          <Link href="/cv" className="text-primary hover:text-primary/80 font-medium transition-colors">CV</Link>
         </nav>
         <a 
-          href="mailto:contact@example.com" 
+          href="mailto:minabasely7@gmail.com" 
           className="text-sm font-medium px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 transition-colors"
         >
           Contact Me
